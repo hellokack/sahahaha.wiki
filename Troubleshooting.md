@@ -8,4 +8,4 @@
 
 ## 🔗 연관 문서 안내
 * 🚀 **프로젝트 처음 세팅하기:** [Getting-Started](https://github.com/hellokack/sahahaha/wiki/Getting%E2%80%90Started)
-* 🛠️ **개발 및 커밋 규칙:** [Development-Guide](https://github.com/hellokack/sahahaha/wiki/Development-Guide)
+* 🛠️ **개발 및 커밋 규칙:** [Development-Guide](https://github.com/hellokack/sahahaha/wiki/Development%E2%80%90Guide)
