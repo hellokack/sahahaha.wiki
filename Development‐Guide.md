@@ -7,5 +7,5 @@
 * 작업이 완료되면 PR을 생성하고 반드시 코드 리뷰를 거친 후 병합(Merge)합니다.
 
 ## 🔗 연관 문서 안내
-* 🚀 **프로젝트 처음 세팅하기:** [Getting-Started](Getting-Started)
-* 🚨 **에러가 발생했다면?:** [Troubleshooting](Troubleshooting)
+* 🚀 **프로젝트 처음 세팅하기:** [Getting-Started](https://github.com/hellokack/sahahaha/wiki/Getting-Started)
+* 🚨 **에러가 발생했다면?:** [Troubleshooting](https://github.com/hellokack/sahahaha/wiki/Troubleshooting)
