@@ -7,5 +7,5 @@
 * **해결:** FastAPI의 `CORSMiddleware` 설정에서 프론트엔드 주소가 `allow_origins`에 포함되어 있는지 확인하세요.
 
 ## 🔗 연관 문서 안내
-* 🚀 **프로젝트 처음 세팅하기:** [[Getting-Started]]
-* 🛠️ **개발 및 커밋 규칙:** [[Development-Guide]]
+* 🚀 **프로젝트 처음 세팅하기:** [Getting-Started](Getting-Started)
+* 🛠️ **개발 및 커밋 규칙:** [Development-Guide](Development-Guide)
