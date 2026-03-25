@@ -9,5 +9,5 @@
 
 ## 🔗 연관 문서 안내
 원활한 협업을 위해 아래의 문서들을 꼭 읽어주세요!
-* 🛠️ **개발 및 커밋 규칙:** [Development-Guide](Development-Guide)
-* 🚨 **자주 발생하는 에러 해결:** [Troubleshooting](Troubleshooting)
+* 🛠️ **개발 및 커밋 규칙:** [Development-Guide](https://github.com/hellokack/sahahaha/wiki/Development-Guide)
+* 🚨 **자주 발생하는 에러 해결:** [Troubleshooting](https://github.com/hellokack/sahahaha/wiki/Troubleshooting)
